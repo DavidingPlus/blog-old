@@ -35,3 +35,10 @@ fontawesome-base() {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+site-image-url(path) {
+  if (substr(path, 0, 1) == '/' && substr(path, 0, 2) != '//') {
+    return hexo-config('rootConfig.root') + substr(path, 1);
+  }
+  return path;
+}

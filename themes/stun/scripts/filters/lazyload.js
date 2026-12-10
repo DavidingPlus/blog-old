@@ -20,7 +20,7 @@ hexo.extend.filter.register(
         // Smallest 1 * 1 pixel transparent gif
         var loadingBlock =
           'data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs='
-        var loadingGIF = `/${theme.images}/loading.svg`
+        var loadingGIF = require('hexo-util').url_for.call(hexo, `/${theme.images}/loading.svg`)
         var phClassName = theme.lazyload.placeholder
         var placeholder = ''
 

@@ -40,7 +40,7 @@
 
     if (hexo-config('footer.bg_image.enable') && hexo-config('footer.bg_image.url')) {
       z-index: $z-index0;
-      background: url(hexo-config('footer.bg_image.url')) no-repeat center / cover;
+      background: url(site-image-url(hexo-config('footer.bg_image.url'))) no-repeat center / cover;
     }
 
     if (hexo-config('footer.mask.enable')) {

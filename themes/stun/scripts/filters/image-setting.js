@@ -1,5 +1,7 @@
 'use strict'
 
+var urlFor = require('hexo-util').url_for
+
 hexo.extend.filter.register(
   'after_post_render',
   function (data) {
@@ -10,6 +12,12 @@ hexo.extend.filter.register(
         // Exit if the src doesn't exists.
         if (!src) {
           return match
+        }
+
+        if (src.startsWith('/') && !src.startsWith('//') &&
+            (hexo.config.root === '/' || !src.startsWith(hexo.config.root))) {
+          match = match.replace(`src="${src}"`, `src="${urlFor.call(hexo, src)}"`)
+          src = urlFor.call(hexo, src)
         }
 
         var search = src.split('?')[1]

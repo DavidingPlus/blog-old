@@ -20,7 +20,7 @@ if (hexo-config('body.bg_image.enable')) {
     &::after {
       bodyBgSet();
       z-index: $z-index-2;
-      background: url(hexo-config('body.bg_image.url')) no-repeat center / cover;
+      background: url(site-image-url(hexo-config('body.bg_image.url'))) no-repeat center / cover;
 
       if (hexo-config('body.bg_image.repeat')) {
         background-repeat: repeat;

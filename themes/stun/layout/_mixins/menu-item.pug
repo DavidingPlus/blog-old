@@ -11,7 +11,7 @@ mixin menuItem(menu, className)
 
       div(class=`header-nav-${className || ''}menu-item`)
         a(
-          href=hasSubMenu ? 'javascript:;' : menuPath
+          href=hasSubMenu ? 'javascript:;' : url_for(menuPath)
           class=`header-nav-${className || ''}menu-item__link`
         )&attributes(aTagAttr)
           if !theme.menu_settings.text_only && menuIcon

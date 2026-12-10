@@ -589,7 +589,7 @@ disqus:
 # Utterances
 # See: https://utteranc.es/
 utterances:
-  enable: true
+  enable: false
   # Github username.
   owner: DavidingPlus
   # Github repository.

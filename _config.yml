@@ -13,7 +13,7 @@ timezone: ''
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://blog.davidingplus.cn/
+url: https://davidingplus.github.io/blog-old/
 
 # 设置永久链接
 # see more: https://github.com/ohroy/hexo-abbrlink/
@@ -152,7 +152,7 @@ live2d:
 # https://github.com/DavidingPlus/hexo-seo-autopush-plus/
 hexo_seo_autopush:
   cron: 0 4 * * *
-  deployBranch: gh-pages-deprecated
+  deployBranch: gh-pages
   baidu:
     enable: false
     date: updated

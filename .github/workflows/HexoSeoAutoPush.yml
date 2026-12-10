@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@main
         with:
-          ref: 'gh-pages-deprecated'
+          ref: 'gh-pages'
       - uses: actions/setup-node@main
         with:
           node-version: latest
